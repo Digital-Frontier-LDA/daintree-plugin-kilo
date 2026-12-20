@@ -1,0 +1,5 @@
+# Authoring surface - kept out of the packaged .dntr.
+# Package surface = plugin.json + icons/ + README.md only.
+# The fixtures and the evidence/authoring doc are data-only and reviewed, not shipped.
+fixtures/
+EVIDENCE.md
